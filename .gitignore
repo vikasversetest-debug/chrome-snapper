@@ -1,0 +1,8 @@
+node_modules
+.env
+items.txt
+reports/
+reports_old/
+*.log
+*.png
+.DS_Store

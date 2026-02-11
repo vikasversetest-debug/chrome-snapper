@@ -1,0 +1,21 @@
+{
+  "name": "pdf-generator",
+  "version": "1.0.0",
+  "description": "Automated PDF generation for order reports",
+  "main": "pdf-generator.js",
+  "scripts": {
+    "start": "node pdf-generator.js"
+  },
+  "keywords": [
+    "puppeteer",
+    "pdf",
+    "automation"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "p-limit": "^3.1.0",
+    "puppeteer": "^21.0.0"
+  }
+}
